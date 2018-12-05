@@ -2,7 +2,7 @@
 
 ## **Introduction**
 
-DisasterRecord API lets you.... The response body is defined with URL parameters sent through a standard HTTP request, and is returned as a JSON object.
+DisasterRecord API lets you...(TODO) The response body is defined with URL parameters sent through a standard HTTP request, and is returned as a JSON object.
 
 samle request:
 ```
@@ -45,6 +45,7 @@ sample response:
 ```
 
 ### Definitions
+(TODO)
 
 ## **URL Parameters**
 
@@ -55,7 +56,9 @@ http://130.108.86.163:8085/disaster_record/api/?_parameters_
 As is standard in URLs, all parameters are separated using the ampersand (&) character. Allowed parameters and examples of their possible values and units are described below.
 
 ### First responder request
+(TODO)
 
 ### Help seeker request
+(TODO)
 
 
