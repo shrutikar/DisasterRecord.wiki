@@ -2,7 +2,49 @@
 
 ## **Introduction**
 
-DisasterRecord API lets you....
+DisasterRecord API lets you.... The response body is defined with URL parameters sent through a standard HTTP request, and is returned as a JSON object.
+
+samle request:
+```
+http://130.108.86.163:8085/wam?user=individual&&request=rescue&time=1471677320000&lat=13.0529181&lon=80.2039631&radius=5000&key=YOUR_API_KEY
+```
+
+sample response:
+```json
+{
+    "Matches": [
+        {
+            "status": "available",
+            "OSM_feature": {
+                "value": "hospital",
+                "key": "amenity",
+                "icon": "https://wiki.openstreetmap.org/w/images/thumb/2/22/Hospital-16.svg/32px-Hospital-16.svg.png"
+            },
+            "name": "Right Hospitals",
+            "destination": {
+                "type": "Point",
+                "coordinates": [
+                    80.2405731,
+                    13.0787952
+                ]
+            },
+            "class": "rescue_match",
+            "other_info": ""
+        }
+    ],
+    "request": {
+        "time_of_the_request": "1471677320000",
+        "type": "rescue_match",
+        "user": "individual",
+        "coordinates": [
+            13.0529181,
+            80.2039631
+        ]
+    }
+}
+```
+
+### Definitions
 
 ## **URL Parameters**
 
@@ -11,5 +53,9 @@ DisasterRecord API request is an HTTP URL of the following form:
 http://130.108.86.163:8085/disaster_record/api/?_parameters_
 ```
 As is standard in URLs, all parameters are separated using the ampersand (&) character. Allowed parameters and examples of their possible values and units are described below.
+
+### First responder request
+
+### Help seeker request
 
 
