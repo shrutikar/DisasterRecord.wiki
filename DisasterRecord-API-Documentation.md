@@ -49,7 +49,8 @@ sample response:
 Make sure you have a valid API key, which you can request [here](link to the agreement and api request form)
 
 ### Definitions
-(TODO)
+* **First responder** - first responder is 
+* **Help seeker** - help seeker is 
 
 ## URL Parameters
 
@@ -58,11 +59,43 @@ DisasterRecord API request is an HTTP URL of the following form:
 http://130.108.86.163:8085/disaster_record/api/?_parameters_
 ```
 As is standard in URLs, all parameters are separated using the ampersand (&) character. Allowed parameters and examples of their possible values and units are described below.
+* `user` - 
+* `request` - 
+* `key' -
+* `time` - 
+* `time_delta` - 
+* `radius` - 
+* `lat` - 
+* `lon` - 
 
 ### First responder request
-(TODO)
+
+First responder HTTP request requires the following list of parameters:
+* `user` 
+* `request` 
+* `key'
+* `time`
+* `time_delta` 
+* `radius`
+* `lat` 
+* `lon`
 
 ### Help seeker request
-(TODO)
+
+Help seeker HTTP request requires the following list of parameters:
+* `user` 
+* `request` 
+* `key'
+* `time`
+* `radius`
+* `lat` 
+* `lon`
+
+## Errors
+DisasterRecord API will return an error message as a JSON object if the HTTP request is constructed in inappropriate format.
+```
+{"message": "Internal error"}
+```
+
 
 
