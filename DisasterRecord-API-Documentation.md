@@ -59,8 +59,8 @@ DisasterRecord API request is an HTTP URL of the following form:
 http://130.108.86.163:8085/disaster_record/api/parameters
 ```
 As is standard in URLs, all parameters are separated using the ampersand (&) character. Allowed parameters and examples of their possible values and units are described below.
-* `dataset` - 
-* `user` - parameter that must be a text string and have a value of either _individual_ or _responder_. If the value passed with this parameter is _individual_ then the 
+* `dataset` - a parameter that must be a text string regarding to a particular natural disaster event. The full list of possible values can be found by issuing the following HTTP request to DisasterRecord API `link goes here`
+* `user` - a parameter that must be a text string and have a value of either _individual_ or _responder_. If the value passed with this parameter is _individual_ then the 
 * `request` - 
 * `key` -
 * `time` - 
