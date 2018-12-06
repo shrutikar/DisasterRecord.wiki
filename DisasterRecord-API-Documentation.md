@@ -2,7 +2,8 @@
 
 ## **Introduction**
 
-DisasterRecord API lets you...(TODO) The response body is defined with URL parameters sent through a standard HTTP request, and is returned as a JSON object.
+DisasterRecord API lets you to retrieve data about help seekers and first responders during natural disaster events. The data is retrieved based on a list of parameters such as time, distance range, and current location, of a help seeker or a first responder. Full list of parameters is described in the next section.  
+The response body is defined with URL parameters sent through a standard HTTP request, and is returned as a JSON object.
 
 samle request:
 ```
@@ -43,6 +44,9 @@ sample response:
     }
 }
 ```
+
+### Before you begin
+Make sure you have a valid API key, which you can request here ()
 
 ### Definitions
 (TODO)
