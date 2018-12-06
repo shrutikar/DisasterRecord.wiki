@@ -64,10 +64,10 @@ As is standard in URLs, all parameters are separated using the ampersand (&) cha
 * `user` - a parameter that must be a text string and have a value of either _individual_ or _responder_. If the value passed with this parameter is _individual_ then the response data gives information about all places that are able to provide help for help seekers. If the parameter's value is _responder_ then the response provides information about all help seekers.
 
 * `request` - a parameter that must be a text string and have value either _rescue_ or _shelter_. The output data specified by this parameter is affected by the `user` parameter also.  
-As a responder -  
+As a _responder_ `user` -  
 if the parameter value is _rescue_ then the API requests to view the needs related to death reports/Missing/trapped/injured/dead/affected/found people and require rescue/health/medical help.  
 if the parameter value is _shelter_ then the API requests to view the needs related to donations/volunteering services/displaced people/evacuations and require shelter/food/supplies help.  
-As an individual user -  
+As an _individual_ `user` -  
 if the parameter value is _rescue_ then the API requests to view available locations providing rescue/health/medical help.  
 if the parameter value is _shelter_ then the API requests to view available locations providing shelter/food/supplies help.  
 
