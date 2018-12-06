@@ -77,7 +77,7 @@ As is standard in URLs, all parameters are separated using the ampersand (&) cha
 
 * `key` - a parameter that must be a text string and is an API key provided to you
 * `time` - specifies the time of the request represented as an integer number in milliseconds
-* `time_delta` - specifies a time range in which the information about help seekers must be return since the request of needs was created. The parameter value is the number of minutes back relatively to the `time` represented as an integer number. If not specified, the default value is 120 (minutes).
+* `time_delta` - specifies a time range in which the information about help seekers must be returned since the request of needs was created. The parameter value is the number of minutes back relatively to the `time` represented as an integer number. If not specified, the default value is 120 (minutes).
 * `radius` - specifies a distance range of the requested locations in the radius of n meters from the `user` location. The parameter value as an integer number in meters. If not specified, the default value is 5000 (meters).
 * `lat` - specifies the latitude of the `user` as a floating point value
 * `lon` - specifies the longitude of the `user` as a floating point value
