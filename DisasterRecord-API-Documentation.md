@@ -7,7 +7,7 @@ The response body is defined with URL parameters sent through a standard HTTP re
 
 samle request:
 ```
-http://130.108.86.163:8085/wam?user=individual&&request=rescue&time=1471677320000&lat=13.0529181&lon=80.2039631&radius=5000&key=YOUR_API_KEY
+http://130.108.86.163:8085/wam?user=individual&request=rescue&time=1471677320000&lat=13.0529181&lon=80.2039631&radius=5000&key=YOUR_API_KEY
 ```
 
 sample response:
