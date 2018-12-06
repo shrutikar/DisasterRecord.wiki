@@ -7,7 +7,7 @@ The response body is defined with URL parameters sent through a standard HTTP re
 
 samle request:
 ```
-http://130.108.86.163:8085/wam?user=individual&request=rescue&time=1471677320000&lat=13.0529181&lon=80.2039631&radius=5000&key=YOUR_API_KEY
+http://130.108.86.163:8085/disaster_record/api?user=individual&request=rescue&time=1471677320000&lat=13.0529181&lon=80.2039631&radius=5000&key=YOUR_API_KEY
 ```
 
 sample response:
@@ -59,7 +59,7 @@ DisasterRecord API request is an HTTP URL of the following form:
 http://130.108.86.163:8085/disaster_record/api/parameters
 ```
 As is standard in URLs, all parameters are separated using the ampersand (&) character. Allowed parameters and examples of their possible values and units are described below.
-* `user` - parameter that has string datatype and can have the following values: individual, 
+* `user` - parameter that must be a text string and have a value of either
 * `request` - 
 * `key` -
 * `time` - 
