@@ -95,7 +95,7 @@ First responder HTTP request requires the following list of parameters in any or
 * `lat` 
 * `lon`
 
-Examples:
+Examples:  
 `http://130.108.86.163:8085/disaster_record/api?dataset=chennai&time=1471677320000&time_delta=377533&lat=12.9461192&lon=80.1387107&radius=5000&user=responder&request=shelter&key=YOUR_API_KEY`
 
 `http://130.108.86.163:8085/disaster_record/api?dataset=chennai&time=1471677320000&time_delta=377533&lat=12.9461192&lon=80.1387107&radius=5000&user=responder&request=rescue&key=YOUR_API_KEY`
@@ -112,7 +112,7 @@ Help seeker HTTP request requires the following list of parameters in any order:
 * `lat` 
 * `lon`
 
-Examples:
+Examples:  
 `http://130.108.86.163:8085/disaster_record/api?dataset=chennai&time=1471677320000&lat=13.0529181&lon=80.2039631&radius=5000&user=individual&request=rescue&key=YOUR_API_KEY`
 
 `http://130.108.86.163:8085/disaster_record/api?dataset=chennai&time=1471677320000&lat=13.0529181&lon=80.2039631&radius=5000&user=individual&request=shelter&key=YOUR_API_KEY`
