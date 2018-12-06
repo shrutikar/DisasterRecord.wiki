@@ -59,6 +59,7 @@ DisasterRecord API request is an HTTP URL of the following form:
 http://130.108.86.163:8085/disaster_record/api/parameters
 ```
 As is standard in URLs, all parameters are separated using the ampersand (&) character. Allowed parameters and examples of their possible values and units are described below.
+* `dataset` - 
 * `user` - parameter that must be a text string and have a value of either _individual_ or _responder_. If the value passed with this parameter is _individual_ then the 
 * `request` - 
 * `key` -
@@ -71,6 +72,7 @@ As is standard in URLs, all parameters are separated using the ampersand (&) cha
 ### First responder request
 
 First responder HTTP request requires the following list of parameters in any order:
+* `dataset`
 * `user` 
 * `request` 
 * `key`
@@ -85,6 +87,7 @@ Examples:
 ### Help seeker request
 
 Help seeker HTTP request requires the following list of parameters in any order:
+* `dataset`
 * `user` 
 * `request` 
 * `key`
