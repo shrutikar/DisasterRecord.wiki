@@ -2,7 +2,7 @@
 
 ## **Introduction**
 
-DisasterRecord API lets you to retrieve data about help seekers and first responders during natural disaster events. The data is retrieved based on a list of parameters such as time, distance range, and current location, of a help seeker or a first responder. Full list of parameters is described in the next section.  
+DisasterRecord API lets you to retrieve data about help seekers and first responders during natural disaster events. The data is retrieved based on a list of parameters such as time, distance range, and current location, of a help seeker or a first responder. Full list of parameters is described in the [next section]('url-parameters').  
 The response body is defined with URL parameters sent through a standard HTTP request, and is returned as a JSON object.
 
 samle request:
