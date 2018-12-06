@@ -108,16 +108,16 @@ Help seeker HTTP request requires the following list of parameters in any order:
 Examples:
 
 ## Errors
-DisasterRecord API will return an error message as a JSON object if the HTTP request is constructed in inappropriate format or if the parameters are provided using a wrong data type.
+* DisasterRecord API will return an error message as a JSON object if the HTTP request is constructed in inappropriate format or if the parameters are provided using a wrong data type.
 ```
 {"message": "Internal Server Error"}
 ```
 
-If you see the the following error:
+* The authorization error:
 ```
 {'error': 'authorization error'}
 ```
-it means that your API key is not valid or missing in the list of parameters passed with the URL.
+indicates that your API key is not valid or missing in the list of parameters passed with the URL.
 
 
 
