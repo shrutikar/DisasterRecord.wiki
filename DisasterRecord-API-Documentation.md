@@ -75,12 +75,12 @@ As is standard in URLs, all parameters are separated using the ampersand (&) cha
   if the parameter value is _shelter_ then the API requests to view available locations providing 
   shelter/food/supplies help.  
 
-* `key` -
-* `time` - 
-* `time_delta` - 
-* `radius` - 
-* `lat` - 
-* `lon` - 
+* `key` - a parameter that must be a text string and is an API key provided to you
+* `time` - specifies the time of the request represented as an integer number in milliseconds
+* `time_delta` - specifies a time range..
+* `radius` - specifies a distance range in which..
+* `lat` - specifies the latitude of the `user` issuing the HTTP request as a float value
+* `lon` - specifies the longitude of the `user` issuing the HTTP request as a float value
 
 ### First responder request
 
@@ -117,7 +117,7 @@ Examples:
 {"message": "Internal Server Error"}
 ```
 
-* The authorization error indicates that your API key is not valid or missing in the list of parameters passed with the URL:
+* The authorization error indicates that your API key is not valid or missing in the list of parameters passed as a part of the URL:
 ```
 {'error': 'authorization error'}
 ```
