@@ -56,7 +56,7 @@ Make sure you have a valid API key, which you can request [here](link to the agr
 
 DisasterRecord API request is an HTTP URL of the following form:
 ```
-http://130.108.86.163:8085/disaster_record/api/?_parameters_
+http://130.108.86.163:8085/disaster_record/api/parameters
 ```
 As is standard in URLs, all parameters are separated using the ampersand (&) character. Allowed parameters and examples of their possible values and units are described below.
 * `user` - parameter that has string datatype and can have the following values: individual, 
