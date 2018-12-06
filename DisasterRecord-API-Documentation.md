@@ -61,7 +61,7 @@ http://130.108.86.163:8085/disaster_record/api/?_parameters_
 As is standard in URLs, all parameters are separated using the ampersand (&) character. Allowed parameters and examples of their possible values and units are described below.
 * `user` - 
 * `request` - 
-* `key' -
+* `key` -
 * `time` - 
 * `time_delta` - 
 * `radius` - 
@@ -73,7 +73,7 @@ As is standard in URLs, all parameters are separated using the ampersand (&) cha
 First responder HTTP request requires the following list of parameters:
 * `user` 
 * `request` 
-* `key'
+* `key`
 * `time`
 * `time_delta` 
 * `radius`
@@ -85,7 +85,7 @@ First responder HTTP request requires the following list of parameters:
 Help seeker HTTP request requires the following list of parameters:
 * `user` 
 * `request` 
-* `key'
+* `key`
 * `time`
 * `radius`
 * `lat` 
