@@ -51,7 +51,7 @@ Make sure you have a valid API key, which you can request here ()
 ### Definitions
 (TODO)
 
-## **URL Parameters**
+## URL Parameters
 
 DisasterRecord API request is an HTTP URL of the following form:
 ```
