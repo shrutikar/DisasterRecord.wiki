@@ -46,7 +46,7 @@ sample response:
 ```
 
 ### Before you begin
-Make sure you have a valid API key, which you can request here ()
+Make sure you have a valid API key, which you can request [here] (www.google.com)
 
 ### Definitions
 (TODO)
