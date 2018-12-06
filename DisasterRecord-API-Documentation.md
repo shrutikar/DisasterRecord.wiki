@@ -80,6 +80,8 @@ First responder HTTP request requires the following list of parameters:
 * `lat` 
 * `lon`
 
+Examples:
+
 ### Help seeker request
 
 Help seeker HTTP request requires the following list of parameters:
@@ -90,6 +92,8 @@ Help seeker HTTP request requires the following list of parameters:
 * `radius`
 * `lat` 
 * `lon`
+
+Examples:
 
 ## Errors
 DisasterRecord API will return an error message as a JSON object if the HTTP request is constructed in inappropriate format.
