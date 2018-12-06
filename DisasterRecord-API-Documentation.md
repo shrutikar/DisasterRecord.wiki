@@ -113,11 +113,11 @@ Examples:
 {"message": "Internal Server Error"}
 ```
 
-* The authorization error:
+* The authorization error indicates that your API key is not valid or missing in the list of parameters passed with the URL:
 ```
 {'error': 'authorization error'}
 ```
-indicates that your API key is not valid or missing in the list of parameters passed with the URL.
+
 
 
 
