@@ -79,8 +79,8 @@ As is standard in URLs, all parameters are separated using the ampersand (&) cha
 * `time` - specifies the time of the request represented as an integer number in milliseconds
 * `time_delta` - specifies a time range..
 * `radius` - specifies a distance range in which..
-* `lat` - specifies the latitude of the `user` issuing the HTTP request as a float value
-* `lon` - specifies the longitude of the `user` issuing the HTTP request as a float value
+* `lat` - specifies the latitude of the `user` as a floating point value
+* `lon` - specifies the longitude of the `user` as a floating point value
 
 ### First responder request
 
