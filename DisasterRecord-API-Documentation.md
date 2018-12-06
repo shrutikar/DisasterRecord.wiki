@@ -49,8 +49,8 @@ sample response:
 Make sure you have a valid API key, which you can request [here](link to the agreement and api request form)
 
 ### Definitions
-* **First responder** - first responder is 
-* **Help seeker** - help seeker is 
+* **First responder** - first responder is a person who is among the first to arrive and provide assistance at the event of natural disasters
+* **Help seeker** - help seeker is a person who is seeking an assistance during the event of a natural disaster due to potential harm to his health caused by lack of supplies (food, water, medications, etc.), flooding, and any type of environment created by the natural disaster.
 
 ## URL Parameters
 
@@ -59,7 +59,7 @@ DisasterRecord API request is an HTTP URL of the following form:
 http://130.108.86.163:8085/disaster_record/api/?_parameters_
 ```
 As is standard in URLs, all parameters are separated using the ampersand (&) character. Allowed parameters and examples of their possible values and units are described below.
-* `user` - 
+* `user` - parameter that has string datatype and can have the following values: individual, 
 * `request` - 
 * `key` -
 * `time` - 
@@ -70,7 +70,7 @@ As is standard in URLs, all parameters are separated using the ampersand (&) cha
 
 ### First responder request
 
-First responder HTTP request requires the following list of parameters:
+First responder HTTP request requires the following list of parameters in any order:
 * `user` 
 * `request` 
 * `key`
@@ -84,7 +84,7 @@ Examples:
 
 ### Help seeker request
 
-Help seeker HTTP request requires the following list of parameters:
+Help seeker HTTP request requires the following list of parameters in any order:
 * `user` 
 * `request` 
 * `key`
