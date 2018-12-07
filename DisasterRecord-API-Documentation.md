@@ -101,8 +101,70 @@ Example requests are shown below.
 * `http://130.108.86.163:8085/disaster_record/api?dataset=chennai&time=1471677320000&time_delta=180&lat=12.9461192&lon=80.1387107&radius=5000&user=responder&request=shelter&key=YOUR_API_KEY`  
 The request is made by a first responder whose coordinates are (lat=12.9461192, lon=80.1387107) at the given time 1471677320000. The API will return information about the needs related to donations/volunteering services/displaced people/evacuations and individuals who require shelter/food/supplies help within 5000m radius within last 180 minutes since the request for the needs have been made.
 
+```json
+{
+  "Matches": [
+    {
+      "text": "RT @ArunkumarR: #URGENT #CHENNAI: 15 units of A1B+ blood needed at Global hosp Chennai by tmrw morning. Cont: Arun +9190032 77770 @Chinmayi...",
+      "created_at": 1452097982000,
+      "destination": {
+        "type": "Point",
+        "coordinates": [
+          80.1387107,
+          12.9461192
+        ]
+      },
+      "flood": false,
+      "match_icon": "https://github.com/shrutikar/DisasterRecord/blob/CFC/static/shelter_need.png",
+      "images": [],
+      "class": "shelter_matching"
+    }
+  ],
+  "request": {
+    "time_of_the_request": "1471677320000",
+    "type": "shelter_matching",
+    "user": "responder",
+    "coordinates": [
+      12.9461192,
+      80.1387107
+    ]
+  }
+}
+```
+
 * `http://130.108.86.163:8085/disaster_record/api?dataset=chennai&time=1471677320000&time_delta=240&lat=12.9461192&lon=80.1387107&radius=2000&user=responder&request=rescue&key=YOUR_API_KEY`  
-The request is made by a first responder whose coordinates are (lat=12.9461192, lon=80.1387107) at the given time 1471677320000. The API will return information about the needs related to death reports/Missing/trapped/injured/dead/affected/found people and who require rescue/health/medical help within 2000m radius within last 240 minutes since the request for the needs have been made.
+The request is made by a first responder whose coordinates are (lat=12.9461192, lon=80.1387107) at the given time 1471677320000. The API will return information about the needs related to death reports/Missing/trapped/injured/dead/affected/found people and who require rescue/health/medical help within 2000m radius within last 240 minutes since the request for the needs have been made.  
+
+```json
+{
+  "Matches": [
+    {
+      "text": "RT @ArunkumarR: #URGENT #CHENNAI: 15 units of A1B+ blood needed at Global hosp Chennai by tmrw morning. Cont: Arun +9190032 77770 @Chinmayi...",
+      "created_at": 1452097982000,
+      "destination": {
+        "type": "Point",
+        "coordinates": [
+          80.1387107,
+          12.9461192
+        ]
+      },
+      "flood": false,
+      "match_icon": "https://github.com/shrutikar/DisasterRecord/blob/CFC/static/shelter_need.png",
+      "images": [],
+      "class": "rescue_match"
+    }
+  ],
+  "request": {
+    "time_of_the_request": "1471677320000",
+    "type": "rescue_match",
+    "user": "responder",
+    "coordinates": [
+      12.9461192,
+      80.1387107
+    ]
+  }
+}
+```
 
 ### Help seeker request
 
