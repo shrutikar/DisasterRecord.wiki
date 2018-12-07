@@ -1,1 +1,1 @@
-Welcome to the DisasterRecord wiki!
+#DisasterRecord
