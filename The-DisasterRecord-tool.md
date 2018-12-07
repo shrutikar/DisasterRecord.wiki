@@ -4,6 +4,12 @@
 
 The DisasterRecord tool processes social media and crowdsourced data including imagery gathered during disaster events to support both individuals and community responders.
 
+
+<p align="center">
+<img src="https://github.com/shrutikar/DisasterRecord/blob/master/layers.png" width="600">
+</p>
+
+
 ## Project Description
 
 DisasterRecord substantially reduces the burden of analysis, interpretation, and decision making in comparison with tools like Ushahidi and Sahana Foundation Software. It enables automatic filtering, categorizing, and crucially, geolocating textual as well as image objects of social media data. Additionally, the tool analyzes geographical data and integrates satellite imagery processed for relevant features (such as flooded urban areas) for better decision making. All social media data processing is in real-time. Thus, DisasterRecord remains up-to-date to meet real-time coordination during the unfolding of a disaster. The iterative design of the tool, along with our ability to test and demonstrate it with real-world data (millions of tweets, background knowledge, satellite images, etc.) of disasters (such as Kerala flood 2018, Houston flood 2016, and Chennai flood 2015) allowed us to benefit from professional feedback of some of the most active humanitarian and non-profit organizations in the area, e.g., Joint IDP Profiling Service, Nepal Monitor, and Digital Humanitarian Network.
@@ -23,7 +29,10 @@ In the aggregation level of analysis, DisasterRecord analyzes, categorizes, and 
 * Location-specific thematic profile:
      * Highlighting and summarizing the most discussed concepts in a region.
 
-<img src="https://github.com/shrutikar/DisasterRecord/blob/master/4.PNG">
+
+<p align="center">
+<img src="https://github.com/shrutikar/DisasterRecord/blob/master/4.PNG" width="600">
+</p>
 
 
 In the individual level analysis, DisasterRecord preserves low-level details to provide individuals with the situational awareness and the kind of available help for their needs. These include:
@@ -32,7 +41,10 @@ In the individual level analysis, DisasterRecord preserves low-level details to 
 * The possible available help around their location matching their needs
 * Route guidance of non-flooded routes for relief workers and individuals seeking help.
 
-<img src="https://github.com/shrutikar/DisasterRecord/blob/master/combined.PNG">
+
+<p align="center">
+<img src="https://github.com/shrutikar/DisasterRecord/blob/master/combined.png" width="600">
+</p>
 
 
 ## Working of the tool
@@ -64,10 +76,21 @@ In the individual level analysis, DisasterRecord preserves low-level details to 
                 │   └── Available    : shelter
                 └── Flood Mapping
 
+
+
 [![Watch the video](https://github.com/shrutikar/DisasterRecord/blob/master/8.PNG)](https://www.youtube.com/watch?v=LuTqBxiIIZc)
+
 
 
 ## Related Publications
 * Shruti Kar, Hussein S. Al-Olimat, Krishnaprasad Thirunarayan, Valerie Shalin, Amit Sheth, and Srinivasan Parthasarathy. ["D-record: Disaster Response and Relief Coordination Pipeline"](#http://knoesis.org/node/2915). In Proceedings of the ACM SIGSPATIAL International Workshop on Advances in Resilient and Intelligent Cities (ARIC 2018). ACM, 2018.
 * Hussein S. Al-Olimat, Krishnaprasad Thirunarayan, Valerie Shalin, and Amit Sheth. [Location Name Extraction from Targeted Text Streams using Gazetteer-based Statistical Language Models](#https://aclanthology.info/papers/C18-1169/c18-1169). The 27th International Conference on Computational Linguistics (COLING 2018).
 * Jiongqian Liang, Peter Jacobs and Srinivasan Parthasarathy (2016). Human Guided Flood Mapping on Satellite Images. ACM SIGKDD Interactive Data Exploration and Analytics.
+
+## Additional Resources
+* [Paper](#http://knoesis.org/node/2915)
+* [Video](#https://goo.gl/wNp3S2)
+* [DisasterRecord wiki page](#http://wiki.knoesis.org/index.php/DisasterRecord)
+* [Github repo](#https://github.com/shrutikar/DisasterRecord)
+* [Ontology link](#https://goo.gl/k344EH)
+* [Slides](#https://www.slideshare.net/knoesis/multiscale-and-multimodal-streaming-data-aggregation-and-processing-for-decision-support-during-natural-disasters)
