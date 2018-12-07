@@ -10,3 +10,14 @@ DisasterRecord meets the requirements of a variety of users. A humanitarian orga
 
 In the aggregation level of analysis, DisasterRecord analyzes, categorizes, and geolocates location names extracted from non-georeferenced tweets. It visualizes aggregated information in a selected geographical bounding box. DisasterRecord eliminates the low-level clutter to surface essential information about disasters to responders. It also abstracts and categorizes data to provide community-level analysis and insights. Upon choosing a location of interest, the key aggregated information includes:
 
+* Location-specific textual data:
+     * Categorizing tweets to need types
+     * Aggregating tweets with respect to location vicinity.
+* Location-specific image features:
+     * Filtering for ‘Flooded images’
+     * Detecting objects of interest to assess severity and needs, including objects like people (to allow for learning about the disaster impact), animals (for monitoring livestock), and vehicles (to assess traffic maneuverability).
+* Location-specific available help:
+     * Categorization of OpenStreetMap features to types and their counts.
+* Location-specific thematic profile:
+     * Highlighting and summarizing the most discussed concepts in a region.
+
