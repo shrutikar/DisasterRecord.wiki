@@ -261,9 +261,16 @@ The request is made by a help seeker whose coordinates are (lat=12.9461192, lon=
 
 * The authorization error indicates that your API key is not valid or missing in the list of parameters passed as a part of the URL:
 ```
-{'error': 'authorization error'}
+{"message": 'Authorization Error'}
 ```
-
+* The incorrect user type error indicates that provided value for the `user` parameter is invalid
+```
+{"message": "Incorrect User Type"}
+```
+* The incorrect request type error indicates that provided value for the `request` parameter is invalid
+```
+{"message": "Incorrect Request Type"}
+```
 
 
 
