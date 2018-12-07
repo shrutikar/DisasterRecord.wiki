@@ -25,4 +25,9 @@ In the individual level analysis, DisasterRecord preserves low-level details to 
 
 * Flooded areas around their location vicinity
 * The possible available help around their location matching their needs
-* Route guidance of non flooded routes for relief workers and individuals seeking help.
+* Route guidance of non-flooded routes for relief workers and individuals seeking help.
+
+## Related Publications
+* Shruti Kar, Hussein S. Al-Olimat, Krishnaprasad Thirunarayan, Valerie Shalin, Amit Sheth, and Srinivasan Parthasarathy. ["D-record: Disaster Response and Relief Coordination Pipeline"](#http://knoesis.org/node/2915). In Proceedings of the ACM SIGSPATIAL International Workshop on Advances in Resilient and Intelligent Cities (ARIC 2018). ACM, 2018.
+* Hussein S. Al-Olimat, Krishnaprasad Thirunarayan, Valerie Shalin, and Amit Sheth. [Location Name Extraction from Targeted Text Streams using Gazetteer-based Statistical Language Models](#https://aclanthology.info/papers/C18-1169/c18-1169). The 27th International Conference on Computational Linguistics (COLING 2018).
+* Jiongqian Liang, Peter Jacobs and Srinivasan Parthasarathy (2016). Human Guided Flood Mapping on Satellite Images. ACM SIGKDD Interactive Data Exploration and Analytics.
