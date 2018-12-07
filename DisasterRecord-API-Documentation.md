@@ -146,11 +146,16 @@ In general, json response has the following structure:
   * `type` is the request type that corresponds to a `request` parameter
   * `user` is the user type that corresponds to a `user` parameter
   * `coordinates` is a JSON array that contains two values `lat` and `lon` to represent coordinates of the `user` issuing the request
-* `Matches` JSON array contains information about either locations, which are able to provide help in disaster recovery or people who seek help based on `user` parameter
+* `Matches` JSON array contains information about either locations, which are able to provide help in disaster recovery or people who seek help based on `user` parameter. **Important**: matches array can be empty if no matches have been found based on the provided search parameters.
   * First responder matches:
     Each element of array is enclosed in `{}` and has the following keys if the request is issued by a first responder:
-    * `text`
-    * `created_at`
+    * `text` is the text message of the tweet posted by a help seeker
+    * `created_at` is the time when the tweet was created
+    * `destination` is the location of the help seeker
+    * `flood` is an indication if the location of the help seeker is flooded or not
+    * `match_icon` contains a link to an icon that can be displayed as an indicator of the location of the help seeker
+    * `class` is the help seeker's class that corresponds to the `request` parameter. Possible values: shelter_matching or rescue_match
+    * `images` is the JSON array that contains more information about the help seeker: number of people, animals, vehicles, presence, existence of drinking water (see example below). **Important**: images array can be empty
   * Help seekers matches:
 
 ### First responder:
