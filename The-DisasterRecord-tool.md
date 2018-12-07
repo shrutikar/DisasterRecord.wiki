@@ -57,7 +57,7 @@ In the individual level analysis, DisasterRecord preserves low-level details to 
                 │   └── Available    : shelter
                 └── Flood Mapping
 
-
+[![Watch the video](https://github.com/shrutikar/DisasterRecord/blob/master/8.PNG)](https://www.youtube.com/watch?v=LuTqBxiIIZc)
 
 
 ## Related Publications
