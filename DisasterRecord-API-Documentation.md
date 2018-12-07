@@ -2,12 +2,13 @@
 
 # **Introduction**
 
-DisasterRecord API lets you to retrieve data about help seekers and first responders during natural disaster events. The data is retrieved based on a list of parameters such as time, distance range, and current location, of a help seeker or a first responder. Full list of parameters is described in the [next section](#url-parameters).  
-The response body is defined with URL parameters sent through a standard HTTP request, and is returned as a JSON object.
+DisasterRecord API lets you retrieve data about help seekers and first responders during natural disaster events. The data is retrieved based on a list of parameters such as time, distance range, and current location, of a help seeker or a first responder. The full list of parameters are described in more details in the [next section](#url-parameters).  
+
+The response body is defined with URL parameters sent through a standard HTTP request and is returned as a JSON object.
 
 samle request:
 ```
-http://130.108.86.163:8085/disaster_record/api?dataset=chennai&user=individual&request=rescue&time=1471677320000&lat=13.0529181&lon=80.2039631&radius=5000&key=YOUR_API_KEY
+http://130.108.86.163:8085/disaster_record/api?campaign=chennai&user=individual&request=rescue&time=1471677320000&lat=13.0529181&lon=80.2039631&radius=5000&key=YOUR_API_KEY
 ```
 
 sample response:
@@ -46,13 +47,13 @@ sample response:
 ```
 
 ## Before you begin
-Make sure you have a valid API key, which you can request [here](link to the agreement and api request form)
+Make sure you have a valid API key, which you can request from [here](https://goo.gl/forms/xw2vm8kpR3MSKJa23).
 
 ## Definitions
-* **First responder** - first responder is a person who is among the first to arrive and provide assistance at the event of natural disasters
-* **Help seeker** - help seeker is a person who is seeking an assistance during the event of a natural disaster due to potential harm to his/her health caused by lack of supplies (food, water, medications, etc.), flooding, and any type of environment created by the natural disaster.  
+* **First responder** - a person who is among the first to arrive and provide assistance at the event of natural disasters. [Wikipedia](https://en.wikipedia.org/wiki/First_responder)
+* **Help seeker** - a person who is seeking assistance during the event of a natural disaster. Those affected individuals might reach out to the nearby places in hope to fulfill health-related needs, rescue needs, or supplies needs.  
 
-In general, as you will see later, all requests and corresponding responses can be divided into to groups. The first group includes all requests made by help seekers in order to receive information about available location that can provide help. The second group consists of all requests made by first responders, where the response contains information about individuals who seek any form of help.
+In general, as you will see later, all requests and corresponding responses can be divided into two groups. The first group includes all requests made by help seekers to receive information about the available locations that can provide help. The second group consists of all requests made by first responders, where the response contains information about individual help requests that first-responders can reach out and respond to.
 
 # URL Parameters
 
@@ -60,27 +61,27 @@ DisasterRecord API request is an HTTP URL of the following form:
 ```
 http://130.108.86.163:8085/disaster_record/api?parameters
 ```
-As is standard in URLs, all parameters are separated using the ampersand (&) character. Allowed parameters and examples of their possible values and units are described below.
-* `dataset` - a parameter that must be a text string regarding to a particular natural disaster event. The full list of possible values can be found by issuing the following HTTP request to DisasterRecord API `link goes here`
+As is a standard in URLs, all parameters are separated using the ampersand (&) character. The parameters and examples of their possible values and units are described below:
+* `campaign` - a predefined natural disaster event id. The full list of possible values can be found by issuing the following HTTP request to DisasterRecord API `link goes here`
 
-* `user` - a parameter that must be a text string and have a value of either _individual_ or _responder_. If the value passed with this parameter is _individual_ then the response data gives information about all places that are able to provide help for help seekers. If the parameter's value is _responder_ then the response provides information about all help seekers.
+* `user` - a parameter that must be a text string and have a value of either _individual_ or _responder_. If the value passed here is _individual_ then the response data gives information about all places that are able to provide help for help seekers. If the parameter's value is _responder_ then the response provides information about all help seekers.
 
 * `request` - a parameter that must be a text string and have value either _rescue_ or _shelter_. The output data specified by this parameter is affected by the `user` parameter also.  
   * As a _responder_ `user` -  
-  if the parameter value is _rescue_ then the API requests to view the needs related to death 
-  reports/Missing/trapped/injured/dead/affected/found people and require rescue/health/medical help.  
-  if the parameter value is _shelter_ then the API requests to view the needs related to donations/volunteering 
-  services/displaced people/evacuations and require shelter/food/supplies help.  
+     * if the parameter value is _rescue_ then the API returns the needs related to death 
+  reports, Missing, trapped, injured, dead, affected, or found people that require rescue/health/medical help.  
+     * if the parameter value is _shelter_ then the API returns the needs related to donations, volunteering 
+  services, displaced people, evacuations that require shelter/food/supplies help.  
   * As an _individual_ `user` -  
-  if the parameter value is _rescue_ then the API requests to view available locations providing 
+     * if the parameter value is _rescue_ then the API returns the available locations providing 
   rescue/health/medical help.  
-  if the parameter value is _shelter_ then the API requests to view available locations providing 
+     * if the parameter value is _shelter_ then the API returns the available locations providing 
   shelter/food/supplies help.  
 
 * `key` - a parameter that must be a text string and is an API key provided to you
-* `time` - specifies the time of the request represented as an integer number in milliseconds
-* `time_delta` - specifies a time range in which the information about help seekers must be returned since the request of needs was created. The parameter value is the number of minutes back relatively to the `time` represented as an integer number. If not specified, the default value is 120 (minutes).
-* `radius` - specifies a distance range of the requested locations in the radius of n meters from the `user` location. The parameter value as an integer number in meters. If not specified, the default value is 5000 (meters).
+* `time` - specifies the time of the request represented as an integer number in [Unix Epoch Time](https://www.epochconverter.com/clock)
+* `time_delta` - specifies a time range used to filter the stream of data from the time of the API request. For example, choosing to get only the data which were posted in Twitter in the last 60 minutes. If not specified, the default value is 120 (minutes)
+* `radius` - specifies the radius range from the users's location in order to return only the data which are within the specified distance. The parameter value is an integer number in meters. If not specified, the default value is 5000 (meters)
 * `lat` - specifies the latitude of the `user` as a floating point value
 * `lon` - specifies the longitude of the `user` as a floating point value
 
@@ -97,12 +98,14 @@ First responder HTTP request requires the following list of parameters in any or
 * `lat` 
 * `lon`
 
-Example requests are shown below.
+Example requests:
 * `http://130.108.86.163:8085/disaster_record/api?dataset=chennai&time=1471677320000&time_delta=180&lat=12.9461192&lon=80.1387107&radius=5000&user=responder&request=shelter&key=YOUR_API_KEY`  
-The request is made by a first responder whose coordinates are (lat=12.9461192, lon=80.1387107) at the given time 1471677320000. The API will return information about the needs related to donations/volunteering services/displaced people/evacuations and individuals who require shelter/food/supplies help within 5000m radius within last 180 minutes since the request for the needs have been made.
+
+   The above API call would only return needs related to donations, volunteering services, displaced people, evacuations and individuals who require shelter/food/supplies help, which are within a 5000m radius from the user's location (i.e., lat=12.9461192, lon=80.1387107), and within the last 180 minutes from the API call time (i.e., 1471677320000).
 
 * `http://130.108.86.163:8085/disaster_record/api?dataset=chennai&time=1471677320000&time_delta=240&lat=12.9461192&lon=80.1387107&radius=2000&user=responder&request=rescue&key=YOUR_API_KEY`  
-The request is made by a first responder whose coordinates are (lat=12.9461192, lon=80.1387107) at the given time 1471677320000. The API will return information about the needs related to death reports/Missing/trapped/injured/dead/affected/found people and who require rescue/health/medical help within 2000m radius within last 240 minutes since the request for the needs have been made.
+
+   The above API call would only return needs related to death reports, missing, trapped, injured, dead, affected, or found people who require rescue/health/medical help, which are within a 2000m radius from the user's location (i.e., lat=12.9461192, lon=80.1387107), and within the last 240 minutes from the API call time (i.e., 1471677320000).
 
 ## Help seeker request
 
@@ -118,15 +121,17 @@ Help seeker HTTP request requires the following list of parameters in any order:
 
 Examples:  
 * `http://130.108.86.163:8085/disaster_record/api?dataset=chennai&time=1471677320000&lat=13.0529181&lon=80.2039631&radius=5000&user=individual&request=rescue&key=YOUR_API_KEY`\
-The request is made by a help seeker whose coordinates are (lat=12.9461192, lon=80.1387107) at the given time 1471677320000. The API will return information about available locations providing rescue/health/medical help within 5000m radius.
+
+   The above API call would only return available locations providing rescue/health/medical help, which are within a 5000m radius from the user's location (i.e., lat=12.9461192, lon=80.1387107).
 
 * `http://130.108.86.163:8085/disaster_record/api?dataset=chennai&time=1471677320000&lat=13.0529181&lon=80.2039631&radius=5000&user=individual&request=shelter&key=YOUR_API_KEY`\
-The request is made by a help seeker whose coordinates are (lat=12.9461192, lon=80.1387107) at the given time 1471677320000. The API will return information about available locations providing shelter/food/supplies help within 5000m radius.
+
+   The above API call would only return available locations providing shelter/food/supplies help, which are within a 5000m radius from the user's location (i.e., lat=12.9461192, lon=80.1387107).
 
 # JSON response
-This section describes structure of responses from DisasterRecord API returned as JSON objects and provides examples for requests made by either a first responder or a help seeker\
+This section describes the structure of the API responses returned as JSON objects and provides examples of requests made by either a first responder or a help seeker
 
-In general, json response has the following structure:
+In general, a json response has the following structure:
 ```json
 {
   "Matches": [],
@@ -303,22 +308,19 @@ In general, json response has the following structure:
 
 # Errors
 * DisasterRecord API will return an error message as a JSON object if the HTTP request is constructed in inappropriate format or if the parameters are provided using a wrong data type.
-```
-{"message": "Internal Server Error"}
-```
+   ```
+   {"message": "Internal Server Error"}
+   ```
 
-* The authorization error indicates that your API key is not valid or missing in the list of parameters passed as a part of the URL:
-```
-{"message": 'Authorization Error'}
-```
+* The authorization error indicates that your API key is not valid or missing from the list of parameters passed as a part of the URL:
+   ```
+   {"message": 'Authorization Error'}
+   ```
 * The incorrect user type error indicates that provided value for the `user` parameter is invalid
-```
-{"message": "Incorrect User Type"}
-```
+   ```
+   {"message": "Incorrect User Type"}
+   ```
 * The incorrect request type error indicates that provided value for the `request` parameter is invalid
-```
-{"message": "Incorrect Request Type"}
-```
-
-
-
+   ```
+   {"message": "Incorrect Request Type"}
+   ```
