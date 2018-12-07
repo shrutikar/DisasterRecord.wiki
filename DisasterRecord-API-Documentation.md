@@ -213,7 +213,7 @@ In general, json response has the following structure:
       },
       "flood": false,
       "match_icon": "https://github.com/shrutikar/DisasterRecord/blob/CFC/static/shelter_need.png",
-      "images": [{"water": bool, "objects": {"person":"5", "dogs": "1", "vehicles": "0"}, "imageURL": url}],
+      "images": [{"water": false, "objects": {"person":"5", "dogs": "1", "vehicles": "0"}, "imageURL": url}],
       "class": "rescue_match"
     }
   ],
