@@ -50,7 +50,9 @@ Make sure you have a valid API key, which you can request [here](link to the agr
 
 ### Definitions
 * **First responder** - first responder is a person who is among the first to arrive and provide assistance at the event of natural disasters
-* **Help seeker** - help seeker is a person who is seeking an assistance during the event of a natural disaster due to potential harm to his/her health caused by lack of supplies (food, water, medications, etc.), flooding, and any type of environment created by the natural disaster.
+* **Help seeker** - help seeker is a person who is seeking an assistance during the event of a natural disaster due to potential harm to his/her health caused by lack of supplies (food, water, medications, etc.), flooding, and any type of environment created by the natural disaster.  
+
+In general, as you will see later, all requests and corresponding responses can be divided into to groups. The first group includes all requests made by help seekers in order to receive information about available location that can provide help. The second group consists of all requests made by first responders, where the response contains information about individuals who seek any form of help.
 
 ## URL Parameters
 
@@ -95,10 +97,12 @@ First responder HTTP request requires the following list of parameters in any or
 * `lat` 
 * `lon`
 
-Examples:  
-* `http://130.108.86.163:8085/disaster_record/api?dataset=chennai&time=1471677320000&time_delta=377533&lat=12.9461192&lon=80.1387107&radius=5000&user=responder&request=shelter&key=YOUR_API_KEY`
+Example requests are shown below.
+* `http://130.108.86.163:8085/disaster_record/api?dataset=chennai&time=1471677320000&time_delta=180&lat=12.9461192&lon=80.1387107&radius=5000&user=responder&request=shelter&key=YOUR_API_KEY`
+The request is made by a first responder whose coordinates are (lat=12.9461192, lon=80.1387107) at the given time 1471677320000. The API will return information about the needs related to donations/volunteering services/displaced people/evacuations and individuals who require shelter/food/supplies help within 5000m radius within last 180 minutes since the request for the needs have been made.
 
-* `http://130.108.86.163:8085/disaster_record/api?dataset=chennai&time=1471677320000&time_delta=377533&lat=12.9461192&lon=80.1387107&radius=5000&user=responder&request=rescue&key=YOUR_API_KEY`
+* `http://130.108.86.163:8085/disaster_record/api?dataset=chennai&time=1471677320000&time_delta=240&lat=12.9461192&lon=80.1387107&radius=2000&user=responder&request=rescue&key=YOUR_API_KEY`
+The request is made by a first responder whose coordinates are (lat=12.9461192, lon=80.1387107) at the given time 1471677320000. The API will return information about the needs related to death reports/Missing/trapped/injured/dead/affected/found people and who require rescue/health/medical help within 2000m radius within last 240 minutes since the request for the needs have been made.
 
 ### Help seeker request
 
