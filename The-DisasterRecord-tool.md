@@ -21,3 +21,8 @@ In the aggregation level of analysis, DisasterRecord analyzes, categorizes, and 
 * Location-specific thematic profile:
      * Highlighting and summarizing the most discussed concepts in a region.
 
+In the individual level analysis, DisasterRecord preserves low-level details to provide individuals with the situational awareness and the kind of available help for their needs. These include:
+
+* Flooded areas around their location vicinity
+* The possible available help around their location matching their needs
+* Route guidance of non flooded routes for relief workers and individuals seeking help.
