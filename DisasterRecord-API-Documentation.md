@@ -150,7 +150,7 @@ The request is made by a first responder whose coordinates are (lat=12.9461192, 
       },
       "flood": false,
       "match_icon": "https://github.com/shrutikar/DisasterRecord/blob/CFC/static/shelter_need.png",
-      "images": [],
+      "images": [{"water": bool, "objects": {"person":"5", "dogs": "1"}, "imageURL": url}],
       "class": "rescue_match"
     }
   ],
@@ -181,7 +181,76 @@ Help seeker HTTP request requires the following list of parameters in any order:
 Examples:  
 * `http://130.108.86.163:8085/disaster_record/api?dataset=chennai&time=1471677320000&lat=13.0529181&lon=80.2039631&radius=5000&user=individual&request=rescue&key=YOUR_API_KEY`
 
+
+```json
+{
+  "Matches": [
+    {
+      "status": "available",
+      "OSM_feature": {
+        "value": "hospital",
+        "key": "amenity",
+        "icon": "https://wiki.openstreetmap.org/w/images/thumb/2/22/Hospital-16.svg/32px-Hospital-16.svg.png"
+      },
+      "name": "Right Hospitals",
+      "destination": {
+        "type": "Point",
+        "coordinates": [
+          80.2405731,
+          13.0787952
+        ]
+      },
+      "class": "rescue_match",
+      "other_info": ""
+    }
+  ],
+  "request": {
+    "time_of_the_request": "1471677320000",
+    "type": "rescue_match",
+    "user": "individual",
+    "coordinates": [
+      13.0529181,
+      80.2039631
+    ]
+  }
+}
+```
+
 * `http://130.108.86.163:8085/disaster_record/api?dataset=chennai&time=1471677320000&lat=13.0529181&lon=80.2039631&radius=5000&user=individual&request=shelter&key=YOUR_API_KEY`
+
+```json
+{
+  "Matches": [
+    {
+      "status": "available",
+      "OSM_feature": {
+        "value": "hospital",
+        "key": "amenity",
+        "icon": "https://wiki.openstreetmap.org/w/images/thumb/2/22/Hospital-16.svg/32px-Hospital-16.svg.png"
+      },
+      "name": "Right Hospitals",
+      "destination": {
+        "type": "Point",
+        "coordinates": [
+          80.2405731,
+          13.0787952
+        ]
+      },
+      "class": "shelter_matching",
+      "other_info": ""
+    }
+  ],
+  "request": {
+    "time_of_the_request": "1471677320000",
+    "type": "shelter_matching",
+    "user": "individual",
+    "coordinates": [
+      13.0529181,
+      80.2039631
+    ]
+  }
+}
+```
 
 ## Errors
 * DisasterRecord API will return an error message as a JSON object if the HTTP request is constructed in inappropriate format or if the parameters are provided using a wrong data type.
