@@ -1,4 +1,6 @@
-# DisasterRecord
+<img src="https://github.com/shrutikar/DisasterRecord/blob/master/drecord-logo.png" align="left" alt="LNEx Logo" width="120"/>
+
+# DisasterRecord 
 
 The DisasterRecord tool processes social media and crowdsourced data including imagery gathered during disaster events to support both individuals and community responders.
 
@@ -26,6 +28,37 @@ In the individual level analysis, DisasterRecord preserves low-level details to 
 * Flooded areas around their location vicinity
 * The possible available help around their location matching their needs
 * Route guidance of non-flooded routes for relief workers and individuals seeking help.
+## Working of the tool
+
+
+
+        .
+        └── DisasterRecord
+            ├── Aggregate Level  
+            │   ├── Need classification
+            │   │   └── need    : rescue
+            │   │   └── need    : shelter
+            │   ├── Object detection from flooded images
+            │   │   └── object    : animals
+            │   │   └── object    : people
+            │   │   └── object    : vehicles
+            │   ├── Available help location from OpenStreetMap
+            │   │   └── osm    : rescue
+            │   │   └── osm    : shelter
+            │   └── Word cloud concepts
+            │       
+            │
+            └── Individual Level 
+                ├── Need markers
+                │   └── need    : rescue
+                │   └── need    : shelter
+                ├── Available Location markers
+                │   └── Available    : rescue
+                │   └── Available    : shelter
+                └── Flood Mapping
+
+
+
 
 ## Related Publications
 * Shruti Kar, Hussein S. Al-Olimat, Krishnaprasad Thirunarayan, Valerie Shalin, Amit Sheth, and Srinivasan Parthasarathy. ["D-record: Disaster Response and Relief Coordination Pipeline"](#http://knoesis.org/node/2915). In Proceedings of the ACM SIGSPATIAL International Workshop on Advances in Resilient and Intelligent Cities (ARIC 2018). ACM, 2018.
