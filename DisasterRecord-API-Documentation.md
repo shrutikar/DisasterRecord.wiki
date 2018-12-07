@@ -150,15 +150,21 @@ In general, json response has the following structure:
   * First responder matches:
     Each element of array is enclosed in `{}` and has the following keys if the request is issued by a first responder:
     * `text` is the text message of the tweet posted by a help seeker
-    * `created_at` is the time when the tweet was created
+    * `created_at` is the time when the tweet was created in milliseconds
     * `destination` is the location of the help seeker
-    * `flood` is an indication if the location of the help seeker is flooded or not
+    * `flood` is an indication if the location of the help seeker is flooded or not (true or false)
     * `match_icon` contains a link to an icon that can be displayed as an indicator of the location of the help seeker
-    * `class` is the help seeker's class that corresponds to the `request` parameter. Possible values: shelter_matching or rescue_match
+    * `class` is the help seeker's class that corresponds to the `request` parameter. Possible values: _shelter_matching_ or _rescue_match_
     * `images` is the JSON array that contains more information about the help seeker: number of people, animals, vehicles, presence, existence of drinking water (see example below). **Important**: images array can be empty
   * Help seekers matches:
-
-### First responder:
+    Each element of array is enclosed in `{}` and has the following keys if the request is issued by a help seeker:
+    * `status` represents the availability of the location, which can provide help
+    * `OSM_feature` describes the location's type and provides a link to an icon that depicts the location
+    * `name` is the name of the location
+    * `destination` is the coordinates of the location
+    * `class` is the class type of the location that depends on the `request` parameter. Possible values: _shelter_matching_ or _rescue_match_
+    * `other_info` includes other information about the location
+### First responder response examples:
 ```json
 {
   "Matches": [
@@ -174,7 +180,7 @@ In general, json response has the following structure:
       },
       "flood": false,
       "match_icon": "https://github.com/shrutikar/DisasterRecord/blob/CFC/static/shelter_need.png",
-      "images": [{"water": bool, "objects": {"person":"5", "dogs": "1", "vehicles": "0"}, "imageURL": url}],
+      "images": [{"water": true, "objects": {"person":"5", "dogs": "1", "vehicles": "0"}, "imageURL": url}],
       "class": "shelter_matching"
     }
   ],
@@ -223,7 +229,7 @@ In general, json response has the following structure:
 }
 ```
 
-### Help seeker:
+### Help seeker response examples:
 
 ```json
 {
