@@ -146,7 +146,29 @@ In general, json response has the following structure:
   * `type` is the request type that corresponds to a `request` parameter
   * `user` is the user type that corresponds to a `user` parameter
   * `coordinates` is a JSON array that contains two values `lat` and `lon` to represent coordinates of the `user` issuing the request
-
+* `Matches` JSON array contains information about either locations, which are able to provide help in disaster recovery or people who seek help based on `user` parameter
+  * First responder matches:
+    The array has the following form if the request is issued by a first responder:
+    ```json
+  "Matches": [
+    {
+      "text": "RT @ArunkumarR: #URGENT #CHENNAI: 15 units of A1B+ blood needed at Global hosp Chennai by tmrw morning. Cont: Arun +9190032 77770 @Chinmayi...",
+      "created_at": 1452097982000,
+      "destination": {
+        "type": "Point",
+        "coordinates": [
+          80.1387107,
+          12.9461192
+        ]
+      },
+      "flood": false,
+      "match_icon": "https://github.com/shrutikar/DisasterRecord/blob/CFC/static/shelter_need.png",
+      "images": [{"water": bool, "objects": {"person":"5", "dogs": "1", "vehicles": "0"}, "imageURL": url}],
+      "class": "shelter_matching"
+    }
+  ]
+    ```
+  * Help seekers matches:
 
 ### First responder:
 ```json
