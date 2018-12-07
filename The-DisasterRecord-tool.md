@@ -1,1 +1,12 @@
-#DisasterRecord
+# DisasterRecord
+
+The DisasterRecord tool processes social media and crowdsourced data including imagery gathered during disaster events to support both individuals and community responders.
+
+## Project Description
+
+DisasterRecord substantially reduces the burden of analysis, interpretation, and decision making in comparison with tools like Ushahidi and Sahana Foundation Software. It enables automatic filtering, categorizing, and crucially, geolocating textual as well as image objects of social media data. Additionally, the tool analyzes geographical data and integrates satellite imagery processed for relevant features (such as flooded urban areas) for better decision making. All social media data processing is in real-time. Thus, DisasterRecord remains up-to-date to meet real-time coordination during the unfolding of a disaster. The iterative design of the tool, along with our ability to test and demonstrate it with real-world data (millions of tweets, background knowledge, satellite images, etc.) of disasters (such as Kerala flood 2018, Houston flood 2016, and Chennai flood 2015) allowed us to benefit from professional feedback of some of the most active humanitarian and non-profit organizations in the area, e.g., Joint IDP Profiling Service, Nepal Monitor, and Digital Humanitarian Network.
+
+DisasterRecord meets the requirements of a variety of users. A humanitarian organization may analyze the situation at a community level for deploying and mobilizing necessary help. A first response coordinator can monitor a specific type of emergency needs. Affected individuals may need to know about the nearest available help. Persons wishing to provide support can identify current needs in the geographic proximity for the type of assistance they can afford.
+
+In the aggregation level of analysis, DisasterRecord analyzes, categorizes, and geolocates location names extracted from non-georeferenced tweets. It visualizes aggregated information in a selected geographical bounding box. DisasterRecord eliminates the low-level clutter to surface essential information about disasters to responders. It also abstracts and categorizes data to provide community-level analysis and insights. Upon choosing a location of interest, the key aggregated information includes:
+
