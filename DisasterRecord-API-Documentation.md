@@ -1,6 +1,6 @@
 
 
-## **Introduction**
+# **Introduction**
 
 DisasterRecord API lets you to retrieve data about help seekers and first responders during natural disaster events. The data is retrieved based on a list of parameters such as time, distance range, and current location, of a help seeker or a first responder. Full list of parameters is described in the [next section](#url-parameters).  
 The response body is defined with URL parameters sent through a standard HTTP request, and is returned as a JSON object.
@@ -45,16 +45,16 @@ sample response:
 }
 ```
 
-### Before you begin
+## Before you begin
 Make sure you have a valid API key, which you can request [here](link to the agreement and api request form)
 
-### Definitions
+## Definitions
 * **First responder** - first responder is a person who is among the first to arrive and provide assistance at the event of natural disasters
 * **Help seeker** - help seeker is a person who is seeking an assistance during the event of a natural disaster due to potential harm to his/her health caused by lack of supplies (food, water, medications, etc.), flooding, and any type of environment created by the natural disaster.  
 
 In general, as you will see later, all requests and corresponding responses can be divided into to groups. The first group includes all requests made by help seekers in order to receive information about available location that can provide help. The second group consists of all requests made by first responders, where the response contains information about individuals who seek any form of help.
 
-## URL Parameters
+# URL Parameters
 
 DisasterRecord API request is an HTTP URL of the following form:
 ```
@@ -84,7 +84,7 @@ As is standard in URLs, all parameters are separated using the ampersand (&) cha
 * `lat` - specifies the latitude of the `user` as a floating point value
 * `lon` - specifies the longitude of the `user` as a floating point value
 
-### First responder request
+## First responder request
 
 First responder HTTP request requires the following list of parameters in any order:
 * `dataset`
@@ -166,7 +166,7 @@ The request is made by a first responder whose coordinates are (lat=12.9461192, 
 }
 ```
 
-### Help seeker request
+## Help seeker request
 
 Help seeker HTTP request requires the following list of parameters in any order:
 * `dataset`
@@ -253,7 +253,7 @@ The request is made by a help seeker whose coordinates are (lat=12.9461192, lon=
 }
 ```
 
-## Errors
+# Errors
 * DisasterRecord API will return an error message as a JSON object if the HTTP request is constructed in inappropriate format or if the parameters are provided using a wrong data type.
 ```
 {"message": "Internal Server Error"}
