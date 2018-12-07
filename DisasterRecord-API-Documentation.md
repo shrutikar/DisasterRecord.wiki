@@ -116,7 +116,7 @@ The request is made by a first responder whose coordinates are (lat=12.9461192, 
       },
       "flood": false,
       "match_icon": "https://github.com/shrutikar/DisasterRecord/blob/CFC/static/shelter_need.png",
-      "images": [],
+      "images": [{"water": bool, "objects": {"person":"5", "dogs": "1", "vehicles": "0"}, "imageURL": url}],
       "class": "shelter_matching"
     }
   ],
@@ -150,7 +150,7 @@ The request is made by a first responder whose coordinates are (lat=12.9461192, 
       },
       "flood": false,
       "match_icon": "https://github.com/shrutikar/DisasterRecord/blob/CFC/static/shelter_need.png",
-      "images": [{"water": bool, "objects": {"person":"5", "dogs": "1"}, "imageURL": url}],
+      "images": [{"water": bool, "objects": {"person":"5", "dogs": "1", "vehicles": "0"}, "imageURL": url}],
       "class": "rescue_match"
     }
   ],
