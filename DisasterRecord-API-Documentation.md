@@ -124,7 +124,7 @@ The request is made by a help seeker whose coordinates are (lat=12.9461192, lon=
 The request is made by a help seeker whose coordinates are (lat=12.9461192, lon=80.1387107) at the given time 1471677320000. The API will return information about available locations providing shelter/food/supplies help within 5000m radius.
 
 # JSON response
-response structure description
+This section describes structure of responses from DisasterRecord API returned as JSON objects and provides examples for requests made by either a first responder or a help seeker
 
 ### First responder:
 ```json
