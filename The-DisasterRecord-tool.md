@@ -43,7 +43,7 @@ In the individual level analysis, DisasterRecord preserves low-level details to 
 
 
 <p align="center">
-<img src="https://github.com/shrutikar/DisasterRecord/blob/master/combined.png" width="600">
+<img src="https://github.com/shrutikar/DisasterRecord/blob/master/combined_big.png" width="600">
 </p>
 
 
