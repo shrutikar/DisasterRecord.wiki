@@ -47,7 +47,7 @@ In the individual level analysis, DisasterRecord preserves low-level details to 
 </p>
 
 
-## Working of the tool
+## DisasterRecord Components & Functionalities
 
 
 
@@ -94,3 +94,8 @@ In the individual level analysis, DisasterRecord preserves low-level details to 
 * [Github repo](#https://github.com/shrutikar/DisasterRecord)
 * [Ontology link](#https://goo.gl/k344EH)
 * [Slides](#https://www.slideshare.net/knoesis/multiscale-and-multimodal-streaming-data-aggregation-and-processing-for-decision-support-during-natural-disasters)
+
+## Acknowledgments
+This project is part of [Kno.e.sis Center](www.knoesis.org) NSF funded project, [HazardSEES](http://wiki.knoesis.org/index.php/Social_and_Physical_Sensing_Enabled_Decision_Support).
+
+<img src="http://knoesis.org/resources/images/hazardssees_logo_final.png" align="left" alt="Knoesis Hazards SEES Project Logo" width="90"/>
