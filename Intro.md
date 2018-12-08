@@ -1,4 +1,4 @@
-<img src="https://github.com/shrutikar/DisasterRecord/blob/master/drecord-logo.png" align="left" alt="DR Logo" width="120"/>
+<img src="https://github.com/shrutikar/DisasterRecord/blob/master/static/drecord-logo.png" align="left" alt="DR Logo" width="120"/>
 
 # DisasterRecord 
 
@@ -6,7 +6,7 @@ The DisasterRecord tool processes social media and crowdsourced data including i
 
 
 <p align="center">
-<img src="https://github.com/shrutikar/DisasterRecord/blob/master/layers.png" width="600">
+<img src="https://github.com/shrutikar/DisasterRecord/blob/master/static/layers.png" width="600">
 </p>
 
 
@@ -31,7 +31,7 @@ In the aggregation level of analysis, DisasterRecord analyzes, categorizes, and 
 
 
 <p align="center">
-<img src="https://github.com/shrutikar/DisasterRecord/blob/master/4.PNG" width="600">
+<img src="https://github.com/shrutikar/DisasterRecord/blob/master/static/4.PNG" width="600">
 </p>
 
 
@@ -43,7 +43,7 @@ In the individual level analysis, DisasterRecord preserves low-level details to 
 
 
 <p align="center">
-<img src="https://github.com/shrutikar/DisasterRecord/blob/master/combined_big.png" width="600">
+<img src="https://github.com/shrutikar/DisasterRecord/blob/master/static/combined_big.png" width="600">
 </p>
 
 
@@ -78,7 +78,7 @@ In the individual level analysis, DisasterRecord preserves low-level details to 
 
 
 
-[![Watch the video](https://github.com/shrutikar/DisasterRecord/blob/master/8.PNG)](https://www.youtube.com/watch?v=LuTqBxiIIZc)
+[![Watch the video](https://github.com/shrutikar/DisasterRecord/blob/master/static/8.PNG)](https://www.youtube.com/watch?v=LuTqBxiIIZc)
 
 
 
