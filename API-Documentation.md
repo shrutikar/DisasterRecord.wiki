@@ -8,7 +8,7 @@ The response body is defined with URL parameters sent through a standard HTTP re
 
 Sample request using the demo API key (for demo purposes, this request always returns the same result):
 ```
-http://130.108.86.163:8085/disaster_record/api?campaign=chennai&user=individual&request=rescue&time=1471677320000&lat=13.0529181&lon=80.2039631&radius=5000&key=8c32d1183251df9828f929b935ae0419
+http://hazardsees.knoesis.org:8085/disaster_record/api?campaign=chennai&user=individual&request=rescue&time=1471677320000&lat=13.0529181&lon=80.2039631&radius=5000&key=8c32d1183251df9828f929b935ae0419
 ```
 
 sample response:
@@ -59,7 +59,7 @@ In general, as you will see later, all requests and corresponding responses can 
 
 DisasterRecord API request is an HTTP URL of the following form:
 ```
-http://130.108.86.163:8085/disaster_record/api?parameters
+http://hazardsees.knoesis.org:8085/disaster_record/api?parameters
 ```
 As is a standard in URLs, all parameters are separated using the ampersand (&) character. The parameters and examples of their possible values and units are described below:
 * `campaign` - a predefined natural disaster event id. The full list of possible values can be found by issuing the following HTTP request to DisasterRecord API `link goes here`
@@ -99,11 +99,11 @@ First responder HTTP request requires the following list of parameters in any or
 * `lon`
 
 Example requests:
-* `http://130.108.86.163:8085/disaster_record/api?campaign=chennai&time=1471677320000&time_delta=180&lat=12.9461192&lon=80.1387107&radius=5000&user=responder&request=shelter&key=YOUR_API_KEY`  
+* `http://hazardsees.knoesis.org:8085/disaster_record/api?campaign=chennai&time=1471677320000&time_delta=180&lat=12.9461192&lon=80.1387107&radius=5000&user=responder&request=shelter&key=YOUR_API_KEY`  
 
    The above API call would only return needs related to donations, volunteering services, displaced people, evacuations and individuals who require shelter/food/supplies help, which are within a 5000m radius from the user's location (i.e., lat=12.9461192, lon=80.1387107), and within the last 180 minutes from the API call time (i.e., 1471677320000).
 
-* `http://130.108.86.163:8085/disaster_record/api?campaign=chennai&time=1471677320000&time_delta=240&lat=12.9461192&lon=80.1387107&radius=2000&user=responder&request=rescue&key=YOUR_API_KEY`  
+* `http://hazardsees.knoesis.org:8085/disaster_record/api?campaign=chennai&time=1471677320000&time_delta=240&lat=12.9461192&lon=80.1387107&radius=2000&user=responder&request=rescue&key=YOUR_API_KEY`  
 
    The above API call would only return needs related to death reports, missing, trapped, injured, dead, affected, or found people who require rescue/health/medical help, which are within a 2000m radius from the user's location (i.e., lat=12.9461192, lon=80.1387107), and within the last 240 minutes from the API call time (i.e., 1471677320000).
 
@@ -120,11 +120,11 @@ Help seeker HTTP request requires the following list of parameters in any order:
 * `lon`
 
 Examples:  
-* `http://130.108.86.163:8085/disaster_record/api?campaign=chennai&time=1471677320000&lat=13.0529181&lon=80.2039631&radius=5000&user=individual&request=rescue&key=YOUR_API_KEY`\
+* `http://hazardsees.knoesis.org:8085/disaster_record/api?campaign=chennai&time=1471677320000&lat=13.0529181&lon=80.2039631&radius=5000&user=individual&request=rescue&key=YOUR_API_KEY`\
 
    The above API call would only return available locations providing rescue/health/medical help, which are within a 5000m radius from the user's location (i.e., lat=12.9461192, lon=80.1387107).
 
-* `http://130.108.86.163:8085/disaster_record/api?campaign=chennai&time=1471677320000&lat=13.0529181&lon=80.2039631&radius=5000&user=individual&request=shelter&key=YOUR_API_KEY`\
+* `http://hazardsees.knoesis.org:8085/disaster_record/api?campaign=chennai&time=1471677320000&lat=13.0529181&lon=80.2039631&radius=5000&user=individual&request=shelter&key=YOUR_API_KEY`\
 
    The above API call would only return available locations providing shelter/food/supplies help, which are within a 5000m radius from the user's location (i.e., lat=12.9461192, lon=80.1387107).
 
