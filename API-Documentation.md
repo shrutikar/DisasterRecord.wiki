@@ -8,7 +8,7 @@ The response body is defined with URL parameters sent through a standard HTTP re
 
 Sample request using the demo API key (for demo purposes, this request always returns the same result):
 ```
-http://130.108.86.163:8085/disaster_record/api?campaign=chennai&user=individual&request=rescue&time=1471677320000&lat=13.0529181&lon=80.2039631&radius=5000&key= 8c32d1183251df9828f929b935ae0419
+http://130.108.86.163:8085/disaster_record/api?campaign=chennai&user=individual&request=rescue&time=1471677320000&lat=13.0529181&lon=80.2039631&radius=5000&key=8c32d1183251df9828f929b935ae0419
 ```
 
 sample response:
