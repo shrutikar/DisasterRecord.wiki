@@ -88,12 +88,12 @@ In the individual level analysis, DisasterRecord preserves low-level details to 
 * Jiongqian Liang, Peter Jacobs and Srinivasan Parthasarathy (2016). Human Guided Flood Mapping on Satellite Images. ACM SIGKDD Interactive Data Exploration and Analytics.
 
 ## Additional Resources
-* [Paper](#http://knoesis.org/node/2915)
-* [Video](#https://goo.gl/wNp3S2)
-* [DisasterRecord wiki page](#http://wiki.knoesis.org/index.php/DisasterRecord)
-* [Github repo](#https://github.com/shrutikar/DisasterRecord)
-* [Ontology link](#https://goo.gl/k344EH)
-* [Slides](#https://www.slideshare.net/knoesis/multiscale-and-multimodal-streaming-data-aggregation-and-processing-for-decision-support-during-natural-disasters)
+* [Paper](http://knoesis.org/node/2915)
+* [Video](https://goo.gl/wNp3S2)
+* [DisasterRecord wiki page](http://wiki.knoesis.org/index.php/DisasterRecord)
+* [Github repo](https://github.com/shrutikar/DisasterRecord)
+* [Ontology link](https://goo.gl/k344EH)
+* [Slides](https://www.slideshare.net/knoesis/multiscale-and-multimodal-streaming-data-aggregation-and-processing-for-decision-support-during-natural-disasters)
 
 ## Acknowledgments
 This project is part of [Kno.e.sis Center](www.knoesis.org) NSF funded project, [HazardSEES](http://wiki.knoesis.org/index.php/Social_and_Physical_Sensing_Enabled_Decision_Support).
